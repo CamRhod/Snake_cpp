@@ -1,4 +1,9 @@
+#include <iostream>
+#include "preparation.hpp"
+#include "draw.cpp" 
 #include <vector>
+int x, y;
+int taille;
 int x, y;
 struct snake
 {
@@ -39,12 +44,6 @@ void bouger(Direction dir, int vitesse = 1) {
             break;
     }
 }
-
-struct position
-{
-    int x; //position de la tete en x
-    int y; //position de la tete en y
-};
 
 void afficherPosition() const {
         std::cout << "Position : (" << x << ", " << y << ")\n";

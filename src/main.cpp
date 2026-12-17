@@ -1,7 +1,7 @@
 #include <iostream>
-#include "snake.cpp"
-#include "preparation.cpp"
-#include "draw.cpp" 
+#include "snake.hpp"
+#include "preparation.hpp"
+#include "draw.hpp" 
 #include "random.hpp"
 #include <random>
 

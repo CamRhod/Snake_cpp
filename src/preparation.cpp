@@ -1,7 +1,12 @@
 //https://www.geeksforgeeks.org/cpp/snake-code-cpp/
-
-
-
+#include <iostream>
+#include "snake.hpp"
+#include "draw.cpp" 
+struct position
+{
+    int x; //position de la tete en x
+    int y; //position de la tete en y
+};
 
 struct fruitcoord
 {

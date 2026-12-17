@@ -1,4 +1,7 @@
 #include <iostream>
+#include <iostream>
+#include "snake.hpp"
+#include "preparation.hpp"
 
 int x, y;
 int fruit_x, fruit_y;
