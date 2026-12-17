@@ -2,9 +2,10 @@
 #include "preparation.hpp"
 #include "draw.cpp" 
 #include <vector>
-int x, y;
+
 int taille;
 int x, y;
+
 struct snake
 {
     std::vector body{};
@@ -13,6 +14,7 @@ struct snake
 }
 ;
 enum class Direction {
+    Stop,
     Haut,
     Bas,
     Gauche,
